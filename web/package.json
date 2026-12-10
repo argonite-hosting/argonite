@@ -9,16 +9,16 @@
     "deploy": "node ../tools/sync-config.mjs && wrangler deploy"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "5.3.0",
-    "@fontsource-variable/geist-mono": "5.3.0",
-    "@fontsource-variable/space-grotesk": "5.3.0",
-    "dompurify": "3.5.0",
-    "marked": "18.2.1",
-    "preact": "11.2.0"
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "dompurify": "3.5.1",
+    "marked": "18.4.0",
+    "preact": "11.3.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261123.1",
-    "vite": "8.3.8",
-    "wrangler": "4.166.0"
+    "@cloudflare/workers-types": "5.20261203.1",
+    "vite": "8.4.1",
+    "wrangler": "4.171.1"
   }
 }
