@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {},
   "devDependencies": {
-    "opentype.js": "2.0.0"
+    "opentype.js": "2.0.2"
   },
   "dependencies": {
-    "@fontsource/space-grotesk": "5.3.0"
+    "@fontsource/space-grotesk": "5.3.1"
   }
 }
